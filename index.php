@@ -29,7 +29,7 @@
     
     <form action="admin.php">
             <h2>Login</h2>
-            <img class="img" src="FB_IMG_1701694581059.jpg" alt="">
+            <img class="img" src="FB_IMG_1701694581059.jpg" alt="Logo">
         <label for="Name">Name</label>
         
         <input type="text" class="txt" name="Name" id="name" required><br>
